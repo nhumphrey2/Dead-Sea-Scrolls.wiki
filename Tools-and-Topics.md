@@ -1,0 +1,5 @@
+Project Technologies: IoT, Java, Node.js, Angular.js, Android, iOS, Docker, AWS, Docker, WordPress, Teradata, Oracle, .NET, C#, SQL, ETL, CSS, MySQL, HTML, Flash, Flex, PHP, XML, API, IIS, Apache, JavaScript, J2EE, Amazon EC2, CMS, LMS, Xamarin, Azure, Kendo UI, TFS, AS 400, NewRelic
+
+Tools/Concepts: GitHub, BitBucket, HipChat, MicroStrategy, Tableau, Dreamweaver, Microsoft Project, Visio, Confluence Wiki, JIRA, DevTest, Planview, Axosoft, PayPal APP (eCommerce), SEO, MailChimp, Google AdWords, Google Analytics, Google Webmaster Tools, Facebook Ads, POC, eLearning, OLT (Online Training), ILT (Instructor Led Training), Non-Degree Programs, Degree Programs, Retention, Attrition, Enrollment, Leaning Management Systems, System Architecture, CapEx, OpEx, MSA, Vendor Licensing, Licensing Forecasting, Professional Services Contracts, Vendor Contract Negotiation, Technology Assessment, Procurement Process, RFI, RFP, SOW, Fiscal Year Planning, Resource Planning, Cash Flow Projections
+
+Project Management: Agile, SCRUM, Waterfall, SDLC, Release Management, UAT, Unit Testing, QA Automation, Load Testing, User Training, Onshore, Offshore
